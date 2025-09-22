@@ -1,24 +1,35 @@
+
 body {
-    background:black;
-}
-.big-box {
-    display:flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    background:red;
-    width:1000px;
-    height:1000px;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 1rem;
 }
 
-.small-box {
-    background:darkblue;
-    width:200px;
-    height:200px;
-    margin:5px;
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 8px;
+    border: 2px solid #000;
+    padding: 8px;
 }
 
-.medium-box {
-    /* border:3px solid white; */
-    display:flex;
-    justify-content: space-around;
+.item {
+    background: lightblue;
+    padding: 1rem;
+    text-align: center;
+}
+
+.width-box {
+    width: 200px;
+}
+
+.basis-box {
+    flex-basis: 200px; /* Height / Width - beroende på flex-direction på dess parent */
+    flex-shrink: 1; /* Se hur objektets storlek minskas när skärmen blir större/mindre */
+    flex-grow:1; /* Se hur objektets storlek ökar när skärmen blir större/mindre */
+}
+
+.min-box {
+    min-width: 200px; /* men krymper aldrig under 200px */
 }
