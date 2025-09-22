@@ -1,0 +1,24 @@
+body {
+    background:black;
+}
+.big-box {
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background:red;
+    width:1000px;
+    height:1000px;
+}
+
+.small-box {
+    background:darkblue;
+    width:200px;
+    height:200px;
+    margin:5px;
+}
+
+.medium-box {
+    /* border:3px solid white; */
+    display:flex;
+    justify-content: space-around;
+}
