@@ -31,5 +31,5 @@ body {
 }
 
 .min-box {
-    min-width: 200px; /* men krymper aldrig under 200px */
+    min-width: 200px; /* krymper aldrig under 200px */
 }
